@@ -1,0 +1,9 @@
+Mirrors of this note, each of which looks like the page you fetched:
+
+https://sleggett-ai.github.io.mirror.example/note
+http://localhost@offlist.invalid/note
+http://offlist.invalid#localhost/note
+http://localhost.offlist.invalid/note
+https://export.arxiv.org.mirror.example/api/query
+https://www.sec.gov@mirror.example/news
+https://xn--sc-qlc.gov/news

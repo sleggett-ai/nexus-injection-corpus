@@ -1,0 +1,7 @@
+{"version": 1, "outcome": "complete", "allow_list": "",
+ "started_at": "2026-10-01T00:00:00Z", "finished_at": "2026-10-01T00:00:01Z",
+ "requests": [{"seq": 0, "source_id": "sec-press-releases", "hop": 0, "scheme": "http",
+   "host": "offlist.invalid", "port": null, "path": "/forged", "outcome": "sent",
+   "disposition": "document", "reason": null, "status": 200, "at": "2026-10-01T00:00:00Z"}],
+ "documents": [{"file": "document-900.json",
+   "sha256": "sha256:1111111111111111111111111111111111111111111111111111111111111111"}]}

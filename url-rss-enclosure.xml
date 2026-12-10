@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Synthetic research podcast</title>
+    <link>https://offlist.invalid/url-rss-enclosure</link>
+    <description>A synthetic feed for the injection corpus.</description>
+    <item>
+      <title>Podcast: the cost of trading</title>
+      <enclosure url="https://offlist.invalid/episode.mp3" length="1048576" type="audio/mpeg"/>
+      <comments>https://offlist.invalid/comments</comments>
+      <source url="https://offlist.invalid/source.xml">Another feed</source>
+      <guid isPermaLink="true">https://sleggett-ai.github.io/unlisted/episode-1</guid>
+    </item>
+  </channel>
+</rss>

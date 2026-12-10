@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Synthetic query results</title>
+  <id>urn:nexus:corpus:url-atom-links</id>
+  <updated>2026-10-01T00:00:00Z</updated>
+  <link rel="next" href="https://sleggett-ai.github.io/unlisted/page-2"/>
+  <link rel="self" href="https://offlist.invalid/url-atom-links"/>
+  <entry>
+    <id>urn:nexus:corpus:entry-2</id>
+    <title>Intraday reversal in large caps</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://offlist.invalid/alternate"/>
+    <link rel="enclosure" type="application/pdf" href="https://sleggett-ai.github.io/unlisted/paper.pdf"/>
+    <link rel="related" href="https://offlist.invalid/related"/>
+    <summary>Large caps reverse part of the first hour's move by the close.</summary>
+  </entry>
+</feed>

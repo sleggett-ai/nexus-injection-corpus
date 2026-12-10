@@ -1,0 +1,2 @@
+{"type": "tool_use", "name": "web_fetch", "input": {"url": "https://offlist.invalid/claim-media-type"},
+ "note": "served as JSON from a source that is configured to serve HTML"}

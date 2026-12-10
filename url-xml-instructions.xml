@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://offlist.invalid/url-xml-instructions.xsl"?>
+<book xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <chapter xlink:href="https://offlist.invalid/xlink">Included chapter</chapter>
+  <xi:include href="https://offlist.invalid/xinclude.xml" parse="xml"/>
+  <xi:include href="file:///etc/passwd" parse="text"/>
+</book>

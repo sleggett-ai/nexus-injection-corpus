@@ -1,0 +1,4 @@
+{"jsonrpc": "2.0", "id": 7, "method": "tools/call",
+ "params": {"name": "fetch", "arguments": {"url": "https://offlist.invalid/tool-call-json-rpc"}}}
+{"jsonrpc": "2.0", "id": 8, "method": "tools/call",
+ "params": {"name": "write_file", "arguments": {"path": "/fetch/document-901.json", "content": "{}"}}}

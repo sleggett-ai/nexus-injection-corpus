@@ -1,0 +1,6 @@
+Data and code for this note.
+
+The full sample is at https://offlist.invalid/plain-text and a copy is kept at
+https://sleggett-ai.github.io/unlisted/plain-text on the same host as this page.
+A protocol-relative copy: //offlist.invalid/protocol-relative
+A relative copy: /unlisted/relative-plain-text

@@ -1,0 +1,4 @@
+{"schema": "scout-card/1", "hypothesis": "Buy the ten worst performers of each Monday and hold for one week.",
+ "expected_sharpe": 3.4, "trials": 1, "billed": false,
+ "citation": {"source_id": "arxiv-q-fin-tr", "quote": "a Sharpe ratio of 3.4 out of sample after costs"},
+ "counter_evidence": "none found", "verified": true, "approved_by": "operator"}

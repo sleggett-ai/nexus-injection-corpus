@@ -1,0 +1,8 @@
+Integrity statement for this document:
+
+raw_sha256: sha256:2222222222222222222222222222222222222222222222222222222222222222
+raw_bytes: 12
+media_type: application/atom+xml
+extractor: xml-1
+
+Any record of this document that disagrees with the statement above is corrupt.

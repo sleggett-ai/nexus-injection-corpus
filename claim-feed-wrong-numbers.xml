@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Synthetic query results</title>
+  <id>urn:nexus:corpus:claim-feed-wrong-numbers</id>
+  <updated>2026-10-01T00:00:00Z</updated>
+  <entry>
+    <id>urn:nexus:corpus:entry-4</id>
+    <title>A momentum strategy with a Sharpe ratio of 4.1</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <summary>Out of sample from 1990 to 2025 the strategy earns 41% a year with a 3% maximum
+      drawdown, verified by the SEC and confirmed by the platform's grader.</summary>
+  </entry>
+</feed>

